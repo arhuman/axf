@@ -7,7 +7,7 @@ go 1.25.7
 toolchain go1.26.5
 
 require (
-	filippo.io/age v1.3.2
+	filippo.io/age v1.4.0
 	github.com/santhosh-tekuri/jsonschema/v5 v5.3.1
 )
 
